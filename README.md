@@ -55,7 +55,7 @@ Do not upload raw data containing customer names, customer IDs, email addresses,
 ## Project Status
 This is a learning and portfolio project demonstrating SQL querying, data validation, KPI analysis, and Power BI dashboard development. It is not professional client work.
 
-## Files to Add
-- SQL analysis script
-- Power BI `.pbix` report
-- Redacted PDF project report
+## Project Files
+- [SQL analysis examples](sql/retail_sales_analysis_examples.sql)
+- [Project Report (PDF)](Global_Retail_Store_SQL_PowerBI_Project_Report.pdf)
+- Power BI `.pbix` report: not uploaded yet
