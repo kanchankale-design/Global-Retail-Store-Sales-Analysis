@@ -58,4 +58,4 @@ This is a learning and portfolio project demonstrating SQL querying, data valida
 ## Project Files
 - [SQL analysis examples](sql/retail_sales_analysis_examples.sql)
 - [Project Report (PDF)](Global_Retail_Store_SQL_PowerBI_Project_Report.pdf)
-- Power BI `.pbix` report: not uploaded yet
+- [Power BI Dashboard (.pbix)](Global_Retail_Store_Sales_Dashboard.pbix)
